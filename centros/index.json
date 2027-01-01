@@ -127,7 +127,7 @@
    "fuente": "Junta de Castilla y León · Datos abiertos · Directorio de Centros Docentes",
    "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/directorio-de-centros-docentes/information/",
    "licencia": "CC BY 4.0 ES",
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-31",
    "provincias": [
     {
      "id": "05",
@@ -256,7 +256,7 @@
    "fuente": "Generalitat Valenciana · Datos abiertos · Centros docentes de la Comunitat Valenciana",
    "url": "https://dadesobertes.gva.es/es/dataset/edu-centros",
    "licencia": "CC BY 4.0",
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-27",
    "provincias": [
     {
      "id": "03",
@@ -287,7 +287,7 @@
    "fuente": "Gobierno Vasco · Open Data Euskadi · Centros docentes no universitarios de Euskadi (+ Modelos lingüísticos, para los niveles)",
    "url": "https://opendata.euskadi.eus/catalogo/-/centros-docentes-no-universitarios-euskadi/",
    "licencia": "CC BY 4.0",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-28",
    "nota": "La fuente no distingue concertado de privado: toda la red privada figura como «privado».",
    "provincias": [
     {
@@ -319,7 +319,7 @@
    "fuente": "Junta de Extremadura · Centros educativos en Extremadura",
    "url": "https://datos.gob.es/es/catalogo/a11002926-centros-educativos-en-extremadura",
    "licencia": "CC BY 4.0",
-   "fecha": "2026-12-23",
+   "fecha": "2027-01-01",
    "nota": "Extremadura publica su listado sin distinguir concertados de privados: todos los centros privados aparecen como «Privado».",
    "provincias": [
     {
@@ -344,7 +344,7 @@
    "fuente": "Xunta de Galicia · Portal de datos abertos · Centros educativos de Galicia (Consellería de Educación, Ciencia, Universidades e Formación Profesional)",
    "url": "https://abertos.xunta.gal/catalogo/ensino-formacion/-/dataset/0257/centros-educativos-galicia",
    "licencia": "Creative Commons BY SA 4.0",
-   "fecha": "2026-12-23",
+   "fecha": "2027-01-01",
    "provincias": [
     {
      "id": "15",
